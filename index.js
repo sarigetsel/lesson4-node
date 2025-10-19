@@ -15,3 +15,5 @@ for(var i=0;i<15;i++)
     appendFileSync("./ex1.txt",text+"\n");
 }
 
+
+
